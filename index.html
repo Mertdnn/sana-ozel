@@ -60,7 +60,7 @@ input,textarea,select{width:100%;padding:10px;border:1px solid var(--line);borde
 <script>
 var S=JSON.parse(document.getElementById("data").textContent);S.L=MEKTUPLAR.L;S.caption=MEKTUPLAR.caption;
 while(S.L.length<26)S.L.push({t:"",p:""});
-var DAY=864e5,START=Date.parse("2026-12-07T18:00:00+03:00"),NY=Date.parse("2027-01-01T00:00:00+03:00"),XM=Date.parse("2026-12-22T00:00:00+03:00");
+var DAY=864e5,START=Date.parse("2026-12-07T15:00:00+03:00"),NY=Date.parse("2027-01-01T00:00:00+03:00"),XM=Date.parse("2026-12-22T00:00:00+03:00");
 var owner=false,prev=false,authed=false,K="",ci=0;
 var EM=["🎄","⭐","🔔","🎁","❄️","🕯️","🧦","🦌","🍪","🎅"];
 function $(s,r){return (r||document).querySelector(s)}
@@ -120,7 +120,7 @@ function M(i,f){
  var m=$("#mo");m.className="on";clearInterval(ci);
  if(!un(i)){
   m.innerHTML='<div class="sh"><h2>Biraz sabır 🤍</h2><small></small><div class="cd"></div><button class="btn x">Tamam</button></div>';
-  $("small",m).textContent=lab(i)+(i<25?", saat 18.00’da":", gece 00.00’da")+" açılacak";
+  $("small",m).textContent=lab(i)+(i<25?", saat 15.00’da":", gece 00.00’da")+" açılacak";
   var f=function(){var r=at(i)-Date.now();if(r<=0){cls();R();M(i);return}$(".cd",m).textContent=fmt(r)};f();ci=setInterval(f,1000);$(".x",m).onclick=cls;return}
  if(seen(i)&&!f){pp(i);return}
  m.innerHTML='<div class="envw"><div class="fl"></div><div class="pp"></div><div class="ft"></div></div><p class="hint">Mektup açılıyor…</p>';
