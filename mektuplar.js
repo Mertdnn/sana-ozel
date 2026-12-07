@@ -5,7 +5,9 @@ var MEKTUPLAR = {
   caption: "Seni çok seviyorum",
   L: [
     // 0 → 7 Aralık
-    { t: `Bakalım bakalım `, p: "foto/0.jpg" },
+    { t: `Birtanem, son zamanlarda birbirimize küçük şeyler yüzünden üzüldük ve ikimiz de kendi köşemize çekildik. Sen yalnız hissettiğini söylediğinde anladım ki sevmek bazen sadece “seviyorum” demek değil, yanında olduğunu gösterebilmek.
+
+Bu ilişkiye başlarken o kadar zorluk yaşadık biliyorsun bunları hatırladıkça diyorum ki bunları aşan insanlar olarak bu tarz tartışmalarda bu denli kalp kırıklıkları ve mesafeler normal değil, cidden düşün ömrüm o kadar şeyi aştık ki… Bugünden itibaren yılbaşına dek her gün sana yazdığım mektupları okuyabilirsin birtanem her biri her güne özel olarak yazıldı. Şimdi bugünün fotoğrafı olarak belki de en çok huzurlu hissettiğim o altınpark gününden bir kare koyuyorum. Ve unutma ki birtanem sağlıklı ilişkiler de bazen hastalanır; Özen, ilgi, çaba ve güvenle yeniden iyileşir. Önemli olan birlikte iyileşmeyi seçmek. Ben seninle bir gelecek seçtim iyileşmemeyi seçeilir miyim...  `, p: "foto/0.jpg" },
     // 1 → 8 Aralık
     { t: `Sevgilim,
 
