@@ -23,7 +23,7 @@ Günaydın sevgilim. Sabah Melih okula giderken sesten uyanıp sana günaydın y
 
 AŞKIM O KADAR KEYİFLİ BİR GÜN Kİ BU ANLATAMAM SANA BA YIL DIM RESMEN, ANNEM SİZE GELECEKMİŞ AMA BEN DÜNNÜ NEŞESİNİ ATAMIYORUM NOLUR BİR DAHA TARTIŞMAYALIM LÜTFEN BEN SNEİ ÇOK SEVİYORUM. Şimdi asıl bugünün mesajını yazma zamanı bebeğim benim. Seni çok seviyorum eğer içinde ufacık bile sorun kaldıysa lütfen çözelim.`, p: "" },
     // 5 → 12 Aralık
-    { t: ``, p: "" },
+    { t: `Aşkım dünü unutamıyorum o kadar güzel denk geldi ki ben seni göremeyeceğim diye çok üzgünken ve hani bildiğin geldin ve seni göremedim birtanem o kadar içime oturdu ki bu durum anlatamam. Nitekim seni görme şansım oldu ve bu o kadar iyi geldi ki bana anlatamam birtanem hani beraber gezdik Zeynep de vardı evet ama yine de çok güzeldi Zeynep'ten gizli öpüştük falan yerim çok keyifliydi ve asla yetmedi bana. Muazzam bir gündü ve ayrılmaktan o kadar korkmuştum ki resmen kendimi bunun olacağına inandırmış gibiydim. Bugün olmasa yarın yarın olmasa öbür gün kesin benden ayrılacka diyordum ama öyle olmadı bir daha da o raddeye gelmeyelim lütfen birtanem benim. Ama o kadar muazzam bir akşamdı ki her şeyi unutturdu bana seni gördüğüm an her şey uçtu gitti resmen yerini huzur kapladı. Muazzamdı ne diyebileceğimi bilmiyorum resmen. Bugünün fotoğrafı sanırım en özel olanı şu ana dek çünkü böyle bir tartışmadan sonra bile bu kadar büyük bir huzura erişebileceğimize ihtimal dahi vermemiştim sevgilim o kadar güzeldi ki, Bir daha böyle olmasın birtanem ben seni her şeyden çok seviyorum, iyi ki varsın ömrüm.`, p: "foto/5.jpg" },
     // 6 → 13 Aralık
     { t: ``, p: "" },
     // 7 → 14 Aralık
