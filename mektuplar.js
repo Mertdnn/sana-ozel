@@ -38,7 +38,7 @@ AŞKIM O KADAR KEYİFLİ BİR GÜN Kİ BU ANLATAMAM SANA BA YIL DIM RESMEN, ANNE
     // 11 → 18 Aralık
     { t: ` Birtanem bu güzel günlerimiz hiç bitmesin ve hiç aklımızdan gitmesin istiyorum. Seninle bir ömür geçirmeye ant içmek benim için hayatımın en uğurlu kararıydı. Bu çiçekleri hep yapmak istemiştim ancak Türkiye'de uygun bir yer bulamamıştım satan ben de o anı unutmayalım ve anısı geçmesin diye hep burada duracak bir lityum çiçeği yaptım birtanem. İyi ki varsın seni çok seviyorum. https://mertdnn.github.io/Lityum-buketi/ `, p: "" },
     // 12 → 19 Aralık
-    { t: ``, p: "" },
+    { t: `AŞKIM O KADAR İYİYDİ Kİ BUGÜN ÇOK EĞLENDİM. Keşke altınparka da gitseydik ancak olmadı, olsun ben böyle de çok eğlendim. Birazruh halin kötüydü bebeğim kıyamam sana her zaman söylüyorum ömrüm eğer ben seni üzmediysem sen üzgünken asla modum düşmeden sana destek olurum, bu senin üzülmene üzülmediğim için değil birtanem seni neşelendirmek istediğim için. Dün seni oradan oraay koşturdum altınparka gideceğiz diye kıyamam. Her zaman seninle beraber koşarım her zaman seninle beraber geleceğe doğru adım atmak istiyorum. Seni gerçekten yemek istiyorum umarım bu haftamız sorunsuz geçer birtanem inşallah diyelim olur belki de :((. İyi ki varsın birtanem seni çok seviyorum.`, p: "foto/12.jpg" },
     // 13 → 20 Aralık
     { t: ``, p: "" },
     // 14 → 21 Aralık
